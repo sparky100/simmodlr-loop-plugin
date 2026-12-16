@@ -1,0 +1,20 @@
+Loop (simmodlr) plugin for Claude
+Copyright (c) 2026 simmodlr. All rights reserved.
+
+Permission is granted, free of charge, to any person to install and use this
+plugin, including the bundled Loop MCP server (server/loop-mcp.mjs) and the
+Loop modelling skill, for personal, educational and commercial modelling work.
+
+You may not copy, modify, merge, publish, distribute, sublicense or sell the
+software or any part of it, or create derivative works from it, except as
+needed to install and run it, without prior written permission from simmodlr.
+
+The bundled server includes third-party open-source components, listed
+with their licenses in THIRD_PARTY_NOTICES.md, which remain under
+their own licenses.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY ARISING FROM THE USE OF OR OTHER DEALINGS IN THE SOFTWARE.

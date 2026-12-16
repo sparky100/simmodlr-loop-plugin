@@ -1,0 +1,17 @@
+{
+  "name": "simmodlr",
+  "owner": {
+    "name": "simmodlr",
+    "email": "Simon@simmodlr.app"
+  },
+  "metadata": {
+    "description": "simmodlr's plugins for Claude: Loop system dynamics modelling."
+  },
+  "plugins": [
+    {
+      "name": "simmodlr-loop",
+      "source": "./",
+      "description": "Build, check, run and fit Loop system dynamics models with Claude, on your own computer."
+    }
+  ]
+}
