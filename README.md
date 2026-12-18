@@ -33,4 +33,4 @@ See https://simmodlr.app/loop/privacy/ . In short: the plugin collects no data, 
 
 ## License
 
-See [LICENSE](LICENSE).
+MIT. See [LICENSE](LICENSE). Bundled third-party components keep their own licences, listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
