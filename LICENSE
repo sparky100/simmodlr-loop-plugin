@@ -1,20 +1,21 @@
-Loop (simmodlr) plugin for Claude
-Copyright (c) 2026 simmodlr. All rights reserved.
+MIT License
 
-Permission is granted, free of charge, to any person to install and use this
-plugin, including the bundled Loop MCP server (server/loop-mcp.mjs) and the
-Loop modelling skill, for personal, educational and commercial modelling work.
+Copyright (c) 2026 Simon Parkinson
 
-You may not copy, modify, merge, publish, distribute, sublicense or sell the
-software or any part of it, or create derivative works from it, except as
-needed to install and run it, without prior written permission from simmodlr.
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
 
-The bundled server includes third-party open-source components, listed
-with their licenses in THIRD_PARTY_NOTICES.md, which remain under
-their own licenses.
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
 FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
 AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY ARISING FROM THE USE OF OR OTHER DEALINGS IN THE SOFTWARE.
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
