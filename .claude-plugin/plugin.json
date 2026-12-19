@@ -1,7 +1,7 @@
 {
   "name": "simmodlr-loop",
   "displayName": "Loop (simmodlr)",
-  "version": "0.8.96",
+  "version": "0.8.100",
   "description": "Build, check, run and fit Loop system dynamics models with Claude, on your own computer: Loop's validator, simulation engine and feedback-loop analysis, plus Loop's modelling method as a skill.",
   "author": { "name": "simmodlr", "url": "https://simmodlr.app" },
   "homepage": "https://simmodlr.app/loop/",
